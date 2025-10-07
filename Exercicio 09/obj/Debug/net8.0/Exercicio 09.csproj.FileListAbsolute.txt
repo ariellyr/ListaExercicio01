@@ -1,0 +1,14 @@
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\bin\Debug\net8.0\Exercicio 09.exe
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\bin\Debug\net8.0\Exercicio 09.deps.json
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\bin\Debug\net8.0\Exercicio 09.runtimeconfig.json
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\bin\Debug\net8.0\Exercicio 09.dll
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\bin\Debug\net8.0\Exercicio 09.pdb
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\Exercicio 09.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\Exercicio 09.AssemblyInfoInputs.cache
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\Exercicio 09.AssemblyInfo.cs
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\Exercicio 09.csproj.CoreCompileInputs.cache
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\Exercicio 09.dll
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\refint\Exercicio 09.dll
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\Exercicio 09.pdb
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\Exercicio 09.genruntimeconfig.cache
+C:\Users\55799992830\source\repos\ListaExercicio01\Exercicio 09\obj\Debug\net8.0\ref\Exercicio 09.dll
